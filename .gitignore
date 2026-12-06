@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.taskpilot_private/
+mcp_servers.json
+
+# Python Virtual Environment & Bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Internal Recovery Backups & Scratch Scripts
+.backup_checkpoint_recovery/
+scratch/
+
+# Databases & Persistence
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# User Workspace Deliverables & Backups
+taskpilot_workspace/
+taskpilot_backups/
+archive/
+
+# Frontend Build & Dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+node_modules/
+dist/
+
+# OS Artifacts
+.DS_Store
+Thumbs.db

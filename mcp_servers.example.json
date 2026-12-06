@@ -1,0 +1,6 @@
+{
+  "my_trusted_server": {
+    "url": "https://your-trusted-mcp-server.example/mcp",
+    "allowed_tools": ["tool_name_that_you_reviewed"]
+  }
+}
